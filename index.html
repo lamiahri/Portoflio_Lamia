@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lamia HOUARI - Portfolio</title>
+    <link href="portfolio_lamia.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav id="navbar">
+      <div class="nav-container">
+        <div class="logo">Lamia HOUARI</div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">A propos</a></li>
+          <li><a href="#portfolio">Projets</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="mobile-menu-toggle" id="mobileMenuToggle">
+          <div class="hamburger"></div>
+          <div class="hamburger"></div>
+          <div class="hamburger"></div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <div class="hero-subtitle">
+          Ingénieure NLP Junior | Traitement Automatique des Langues
+        </div>
+        <h1>Donner une voix aux données, du sens aux machines.</h1>
+        <p class="subtitle">
+          Diplômée en NLP et machine learning, je conçois des systèmes de
+          traitement du langage naturel à fort impact humain.
+        </p>
+        <a href="#portfolio" class="cta-button">Découvrez mes projets</a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title fade-in">A propos</h2>
+        <div class="about-content">
+          <div class="about-image slide-in-left"></div>
+          <div class="about-text slide-in-right">
+            <h3>Passionnée par le langage et l'intelligence artificielle</h3>
+            <p>
+              Diplômée d'un Master en Traitement Automatique des Langues (NLP &
+              machine learning) à l'Université Sorbonne Paris Nord, et d'un
+              Master 2 MIASHS – Technologies du Handicap & Accessibilité
+              Numérique à l'Université Paris 8.
+            </p>
+            <p>
+              Je conçois des pipelines NLP, des modèles de génération de texte
+              et des systèmes d'analyse sémantique. Mon projet AccessSpeak
+              illustre ma capacité à développer des applications NLP complètes,
+              du modèle Seq2Seq à l'intégration sur robot humanoïde.
+            </p>
+            <p>
+              Je suis à la recherche d'un poste d'ingénieure NLP junior pour
+              travailler sur des problématiques de compréhension du langage,
+              génération de texte ou analyse sémantique.
+            </p>
+            <div class="skills">
+              <span class="skill-tag">NLP</span>
+              <span class="skill-tag">Machine Learning</span>
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">Analyse de corpus</span>
+              <span class="skill-tag">Développement Web</span>
+              <span class="skill-tag">Accessibilité RGAA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+      <div class="container">
+        <h2 class="section-title fade-in">Compétences</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>NLP & Traitement du Langage</h3>
+            <ul>
+              <li>Python (NLTK, spaCy, Hugging Face)</li>
+              <li>Modèles Seq2Seq</li>
+              <li>Analyse de corpus & annotation</li>
+              <li>Sentiment Analysis</li>
+              <li>FastAPI pour services NLP</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Machine Learning</h3>
+            <ul>
+              <li>Entraînement de modèles</li>
+              <li>Génération de texte</li>
+              <li>Classification & clustering</li>
+              <li>RStudio & statistiques</li>
+              <li>Modules linguistiques à base de règles</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Développement Web & Mobile</h3>
+            <ul>
+              <li>HTML / CSS / JavaScript</li>
+              <li>PHP & MySQL</li>
+              <li>React / Node.js</li>
+              <li>Java Android</li>
+              <li>Firebase & SQLite</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Accessibilité & Outils</h3>
+            <ul>
+              <li>Audit RGAA / RAAM</li>
+              <li>Conception inclusive</li>
+              <li>Git / VS Code / Figma</li>
+              <li>Android Studio / Eclipse</li>
+              <li>Pepper SDK & robotique</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+      <div class="container">
+        <h2 class="section-title fade-in">Projets</h2>
+        <div class="portfolio-grid">
+          <!-- Projet 1 : AccessSpeak -->
+          <div class="portfolio-item">
+            <div class="carousel">
+              <div class="carousel-images">
+                <img
+                  src="images/Accesspeak.jpg"
+                  alt="Application AccessSpeak : interface de sélection de pictogrammes par catégories"
+                />
+                <img
+                  src="images/accesspeak2.jpg"
+                  alt="Robot Pepper utilisé dans le projet AccessSpeak pour vocaliser les phrases générées"
+                />
+              </div>
+              <button class="carousel-btn prev" aria-label="Image précédente">
+                &#10094;
+              </button>
+              <button class="carousel-btn next" aria-label="Image suivante">
+                &#10095;
+              </button>
+            </div>
+            <div class="portfolio-content">
+              <h4>AccessSpeak – NLP & Communication Alternative</h4>
+              <p>
+                Système de communication alternative pour personnes avec
+                troubles de la parole. Un modèle Seq2Seq génère des phrases
+                naturelles à partir de pictogrammes, envoyées au robot Pepper
+                qui les vocalise via une API Python/FastAPI.
+              </p>
+              <div class="portfolio-tech">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">FastAPI</span>
+                <span class="tech-tag">Seq2Seq</span>
+                <span class="tech-tag">Java Android</span>
+                <span class="tech-tag">Pepper SDK</span>
+                <span class="tech-tag">SQLite</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Projet 2 : Hantraide -->
+          <div class="portfolio-item">
+            <div class="carousel">
+              <div class="carousel-images">
+                <img
+                  src="images/hantraide1.png"
+                  alt="Page d'accueil du site Hantraide"
+                />
+                <img
+                  src="images/hantraide2.png"
+                  alt="Page interne avec widget d'accessibilité ouvert"
+                />
+              </div>
+              <button class="carousel-btn prev" aria-label="Image précédente">
+                &#10094;
+              </button>
+              <button class="carousel-btn next" aria-label="Image suivante">
+                &#10095;
+              </button>
+            </div>
+            <div class="portfolio-content">
+              <h4>Site Web Accessible – Hantraide</h4>
+              <p>
+                Création d'un site web dynamique et accessible pour
+                l'association Hantraide, conforme aux normes RGAA. Widget
+                d'accessibilité intégré : zoom, mode sombre, mode minimaliste.
+              </p>
+              <div class="portfolio-tech">
+                <span class="tech-tag">HTML/CSS</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">PHP</span>
+                <span class="tech-tag">RGAA</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Projet 3 : E-learning -->
+          <div class="portfolio-item">
+            <div class="carousel">
+              <div class="carousel-images">
+                <img
+                  src="images/mooc3.png"
+                  alt="Interface de la plateforme e-learning ENS Oran"
+                />
+                <img
+                  src="images/mooc5.png"
+                  alt="Page cours en ligne sur l'approche par compétences"
+                />
+              </div>
+              <button class="carousel-btn prev" aria-label="Image précédente">
+                &#10094;
+              </button>
+              <button class="carousel-btn next" aria-label="Image suivante">
+                &#10095;
+              </button>
+            </div>
+            <div class="portfolio-content">
+              <h4>Plateforme E-learning – ENS d'Oran</h4>
+              <p>
+                Conception et développement d'une plateforme de cours en ligne
+                accessible pour l'École Normale Supérieure d'Oran. Navigation
+                modulaire, mode sombre et exercices interactifs.
+              </p>
+              <div class="portfolio-tech">
+                <span class="tech-tag">HTML/CSS</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">PHP</span>
+                <span class="tech-tag">MySQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Projet 4 : ClickNCook -->
+          <div class="portfolio-item">
+            <div class="carousel">
+              <div class="carousel-images">
+                <img
+                  src="images/clickncook1.png"
+                  alt="Page d'accueil Click'N'Cook avec les recettes les mieux notées"
+                />
+                <img
+                  src="images/clickncook2.png"
+                  alt="Page détail recette avec ingrédients, étapes et système d'avis"
+                />
+              </div>
+              <button class="carousel-btn prev" aria-label="Image précédente">
+                &#10094;
+              </button>
+              <button class="carousel-btn next" aria-label="Image suivante">
+                &#10095;
+              </button>
+            </div>
+            <div class="portfolio-content">
+              <h4>Click'N'Cook – Site Web Dynamique</h4>
+              <p>
+                Site web dynamique de recettes de cuisine avec recherche,
+                système de notation et avis utilisateurs. Back-end PHP/MySQL
+                avec hébergement sur serveur universitaire.
+              </p>
+              <div class="portfolio-tech">
+                <span class="tech-tag">HTML/CSS</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">PHP</span>
+                <span class="tech-tag">MySQL</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="contact-content">
+          <h2 class="section-title fade-in">À votre disposition</h2>
+          <p class="fade-in">
+            Je reste à votre disposition pour un entretien afin de vous exposer
+            plus en détail ma motivation et mes compétences en NLP et machine
+            learning.
+          </p>
+          <form class="contact-form fade-in">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Nom</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Votre nom"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="votre.email@example.com"
+                  required
+                />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Sujet</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Sujet de votre message"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Écrivez votre message ici..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Envoyer</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-left">
+            <p>&copy; 2026 Lamia HOUARI. Tous droits réservés.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="portfolio_lamia.js"></script>
+  </body>
+</html>
